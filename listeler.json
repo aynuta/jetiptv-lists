@@ -1,0 +1,85 @@
+{
+ "surum": 1,
+ "guncelleme": "2026-12-07",
+ "not": "Bu dosya uygulamanın 'Online Kanal Listeleri' sayfasını besler. Buradaki kayıtları değiştirmek APK güncellemesi GEREKTİRMEZ — uygulama açılışta ve 'güncelle' düğmesinde bu dosyayı okur.",
+ "listeler": [
+  {
+   "grup": "🇹🇷 Türkçe",
+   "ad": "Türkçe Kanallar (dil)",
+   "url": "https://iptv-org.github.io/iptv/languages/tur.m3u",
+   "not": "188 kanal"
+  },
+  {
+   "grup": "🇹🇷 Türkçe",
+   "ad": "Türkiye (ülke)",
+   "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+   "not": "186 kanal"
+  },
+  {
+   "grup": "🌍 Ülkeler",
+   "ad": "Almanya",
+   "url": "https://iptv-org.github.io/iptv/countries/de.m3u",
+   "not": "286 kanal"
+  },
+  {
+   "grup": "🌍 Ülkeler",
+   "ad": "ABD",
+   "url": "https://iptv-org.github.io/iptv/countries/us.m3u",
+   "not": "1.529 kanal"
+  },
+  {
+   "grup": "🌍 Ülkeler",
+   "ad": "İngiltere",
+   "url": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+   "not": "276 kanal"
+  },
+  {
+   "grup": "🌍 Ülkeler",
+   "ad": "Fransa",
+   "url": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+   "not": "232 kanal"
+  },
+  {
+   "grup": "🎬 Kategoriler",
+   "ad": "Haber",
+   "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
+   "not": "1.075 kanal"
+  },
+  {
+   "grup": "🎬 Kategoriler",
+   "ad": "Spor",
+   "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+   "not": "529 kanal"
+  },
+  {
+   "grup": "🎬 Kategoriler",
+   "ad": "Film",
+   "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+   "not": "766 kanal"
+  },
+  {
+   "grup": "🎬 Kategoriler",
+   "ad": "Müzik",
+   "url": "https://iptv-org.github.io/iptv/categories/music.m3u",
+   "not": "787 kanal"
+  },
+  {
+   "grup": "🎬 Kategoriler",
+   "ad": "Çocuk",
+   "url": "https://iptv-org.github.io/iptv/categories/kids.m3u",
+   "not": "457 kanal"
+  },
+  {
+   "grup": "🎬 Kategoriler",
+   "ad": "Belgesel",
+   "url": "https://iptv-org.github.io/iptv/categories/documentary.m3u",
+   "not": "248 kanal"
+  },
+  {
+   "grup": "🌐 Hepsi",
+   "ad": "Dünya (tüm kanallar)",
+   "url": "https://iptv-org.github.io/iptv/index.m3u",
+   "not": "11.608 kanal · büyük"
+  }
+ ]
+}
