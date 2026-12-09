@@ -1,5 +1,5 @@
 {
-  "version": "1.28.6",
+  "version": "1.28.8",
   "url": "https://drive.google.com/open?id=19djUPjkLy3-sYkTFutFmJzMRecUZLqvU",
-  "notes": "1.28.6: pencere modunda gezinme serbest (uyari kaldirildi) · film detayi kendiliginden kategori sayfasina donmuyor · tam ekranda GERI calisiyor · secili kutu/cubuk parlak cerceve · eski Android TV kutularinda siyah ekran (app.js '?.' sozdizimi) giderildi."
+  "notes": "1.28.8: her açılışta logo (10 dk sınırı kaldırıldı, 1,5-2,6 sn) · pencere modunda film detayı korunuyor · gezinme kilidi yok · tam ekranda GERİ çalışıyor · seçili kutu/çubuk parlak çerçeve · eski Android TV kutularında siyah ekran giderildi."
 }
