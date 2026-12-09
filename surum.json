@@ -1,5 +1,5 @@
 {
-  "version": "1.28.2",
+  "version": "1.28.3",
   "url": "https://drive.google.com/open?id=19djUPjkLy3-sYkTFutFmJzMRecUZLqvU",
-  "notes": "Tam ekran kumanda duzeltmesi: secili kutu/oynatma cubugu artik PARLAK CERCEVE ile gorunuyor, cubuk seciliyken sag/sol 10 sn sariyor ve buyuk yaziyla (+10sn 03:52 / 08:00) gosteriyor, asagi ile kutulara inilip OK ile calistiriliyor. Pencere moduna donuste arkadaki sayfa kategori listesine donmuyor (film detayi yerinde kaliyor)."
+  "notes": "1.28.3: tam ekranda GERI tusu calisiyor (pencereye doner, kaldigi yerden devam), Kapat/pencere sonrasi arkadaki film detayi korunuyor (kategori listesine donmuyor), kapanista logo sizmasi icin siyah perde, OSD her buffer dolumunda kendiliginden acilmiyor."
 }
