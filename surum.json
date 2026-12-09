@@ -1,5 +1,5 @@
 {
-  "version": "1.28.8",
+  "version": "1.28.11",
   "url": "https://drive.google.com/open?id=19djUPjkLy3-sYkTFutFmJzMRecUZLqvU",
-  "notes": "1.28.8: her açılışta logo (10 dk sınırı kaldırıldı, 1,5-2,6 sn) · pencere modunda film detayı korunuyor · gezinme kilidi yok · tam ekranda GERİ çalışıyor · seçili kutu/çubuk parlak çerçeve · eski Android TV kutularında siyah ekran giderildi."
+  "notes": "1.28.11: filmlerde tembel yükleme (kategoriye basınca afiş+kapak gelir, sayfa anında açılır) · açılış sayfasındaki güncelleme/açıklama bandı kaldırıldı · tam ekrandan Kapat'ta mavi ekran giderildi (webOS) · pencere modunda film detayı korunuyor."
 }
